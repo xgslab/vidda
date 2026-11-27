@@ -1,6 +1,7 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-us.xml" tvg-shift=0 m3uautoload=1
 
-#EXTINF:-1 group-title="News" tvg-id="NHK東京・総合" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png", NHK G
+#EXTINF:-1 group-title="News" tvg-id="NHK総合 東京" tvg-name="NHK G" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/nhk_g.png", NHK G
+http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01
 
 #EXTINF:-1 tvg-id="CNA.sg@SD" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="News",CNA (1080p) 
