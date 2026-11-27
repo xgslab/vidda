@@ -4,6 +4,9 @@
 http://tsb-mega.i9.ee/stream/nhkg_avc_1080p
 https://naori-test.netgenx.site/pxx.php?shk_cid=hdgd01
 
+#EXTINF:-1 tvg-id="abema-news" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/abema-news/logo.png?height=48&quality=30&version=20200413&width=128" group-title="News" ,ABEMA NEWS
+https://linear-abematv.akamaized.net/preview/channel/abema-news/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CNA.sg@SD" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="News",CNA (1080p) 
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 
